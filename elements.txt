@@ -1,0 +1,96 @@
+----- rowData content --------------
+
+--- meal container -------- 
+ 
+ <div class="col-md-3">
+     <div class="meal-container rounded rounded-4">
+         <img class="meal-image w-100 h-100" src="" alt="">
+         <div class="meal-name-container d-flex justify-content-center align-items-center">
+             <p class="meal-name text-black fs-3 fw-medium"></p>
+         </div>
+     </div>
+ </div>
+
+ -----------------------
+
+--- category container --------
+
+<div class="col-md-3">
+    <div class="category-container rounded rounded-4">
+        <img class="category-image w-100 h-100" src="" alt="">
+        <div
+        class="category-name-container flex-column d-flex justify-content-center align-items-center">
+            <h2 class="category-name text-black fs-3 fw-medium"></h2>
+            <p class="category-desc text-black fs-5 fw-light text-center"></p>
+        </div>
+    </div>
+</div>
+
+---------------------------
+
+--- ingrediant container ---------
+
+<div class="col-md-3">
+  <div class="ingrediant-container rounded rounded-4">
+      <img class="ingrediant-image w-100 h-100" src="" alt="">
+      <div
+          class="ingrediant-name-container flex-column d-flex justify-content-center align-items-center">
+          <h2 class="ingrediant-name text-black fs-3 fw-medium"></h2>
+          <p class="ingrediant-desc text-black fs-5 fw-light text-center"></p>
+      </div>
+  </div>
+</div>
+
+-----------------------------------
+
+--- area container ---------------
+
+<div class="col-md-3">
+     <div class="area-container d-flex flex-column justify-content-center align-items-center p-5">
+         <i class="fa-solid fa-flag d-block fs-2 my-2" style="color: #ffffff;"></i>
+         <h2 class="area-name text-white fw-bold"></h2>
+     </div>
+ </div>
+
+---------------------------------
+
+--- meal details container --------
+
+ <div class="col-md-4">
+     <div class="image-container rounded rounded-2">
+         <img id="mealShowImg" src=""
+             class="w-100 h-100 rounded rounded-2 d-block" alt="">
+     </div>
+     <h2 id="mealShowName" class="text-white"></h2>
+ </div>
+ <div class="col-md-8">
+     <h2 class="text-white fw-bolder">instructions :</h2>
+     <p class="text-white d-block" id="mealShowInstructions"></p>
+     <p class="d-block fs-2 text-white fw-bolder">Area : <span class="fs-2 text-white fw-medium"
+             id="mealShowArea"></span></p>
+     <p class="d-block fs-2 text-white fw-bolder">Category : <span class="fs-2 text-white fw-medium"
+             id="mealShowCategory"></span></p>
+     <h2 class="text-white fw-bolder">Recieps :</h2>
+     <div class="my-3" id="mealShowRecieps">
+         <span class="rounded rounded-2 p-2 m-1 bg-info text-primary-emphasis">Lorem, ipsum.</span>
+     </div>
+     <h2 class="text-white fw-bolder">Tags :</h2>
+     <div class="tags-area">
+         <a href="" class="btn btn-success" id="mealShowSource">Source</a>
+         <a href="" class="btn btn-danger" id="mealShowYoutube"><i
+  class="fa-brands fa-youtube text-white"></i> Youtube</a>
+     </div>
+ </div>
+
+--------------------------------------
+
+// APIs >> https://www.themealdb.com/api.php
+/*
+> https://www.themealdb.com/api/json/v1/1/search.php?s=
+> https://www.themealdb.com/api/json/v1/1/search.php?s=Arrabiat
+> https://www.themealdb.com/api/json/v1/1/search.php?f=a
+> https://www.themealdb.com/api/json/v1/1/categories.php
+> https://www.themealdb.com/api/json/v1/1/list.php?i=list
+> https://www.themealdb.com/api/json/v1/1/filter.php?i=
+> https://www.themealdb.com/api/json/v1/1/list.php?a=list
+*/

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy</title>
+    <link rel="icon" href="./images/apple-image1.png">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/media.css">
+</head>
+
+<body class="bg-black">
+
+    <div id="lazyLoading" class="spinner-container d-none justify-content-center align-items-center">
+        <div class="loader"></div>
+    </div>
+    <div class="offcanvas-wrapper">
+        <div class="offcanvas-handle d-flex flex-column">
+            <div class="yummy-brand">
+                <img src="./images/apple-image1.png" alt="">
+            </div>
+            <button class="w-100 my-auto" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithHandle"
+                aria-controls="offcanvasWithHandle" id="offcanvasHandle">
+                <i class="fa-solid fa-burger fs-2"></i>
+            </button>
+            <div class="sharing-icons">
+                <i class="fa-solid fa-share-nodes fs-4 d-block mx-auto"></i>
+                <i class="fa-solid fa-earth-americas fs-4 d-block mx-auto my-1"></i>
+            </div>
+        </div>
+
+
+        <div class="offcanvas border-0 bg-black offcanvas-start" tabindex="-1" id="offcanvasWithHandle"
+            aria-labelledby="offcanvasWithHandleLabel">
+            <ul>
+                <li class="visually-hidden">
+                    <button id="searchBtn">Search</button>
+                </li>
+                <li class="visually-hidden">
+                    <button id="categoryBtn">Categories</button>
+                </li>
+                <li class="visually-hidden">
+                    <button id="areaBtn">Area</button>
+                </li>
+                <li class="visually-hidden">
+                    <button id="ingBtn">Ingrediants</button>
+                </li>
+                <li class="visually-hidden">
+                    <button id="contactBtn">Contact Us</button>
+                </li>
+            </ul>
+            <div class="addS">
+                <div class="social-media-icons my-2">
+                    <i class="fa-brands fa-facebook text-white mx-1"></i>
+                    <i class="fa-brands fa-twitter text-white mx-1"></i>
+                    <i class="fa-solid fa-globe text-white mx-1"></i>
+                </div>
+                <span class="d-block text-white fs-6">Copyright Â© 2019 All Rights
+                    Reserved.</span>
+            </div>
+        </div>
+    </div>
+    <section class="main-display-section my-3">
+        <div class="container p-2">
+            <div class="search-form d-none row justify-content-center" id="searchForm">
+                <div class="mb-3 col-md-5">
+                    <input type="text" class="form-control" id="mealNameSearch" placeholder="search by meal name">
+                </div>
+                <div class="mb-3 col-md-5">
+                    <input type="text" class="form-control" id="mealLetterSearch" maxlength="1"
+                        placeholder="search by meal first letter">
+                </div>
+            </div>
+            <div class="contact-form row g-4 d-none justify-content-center" id="contactForm">
+                <div class="col-md-5">
+                    <input type="email" class="form-control mb-2" id="userMail" placeholder="enter your email">
+                    <div class="alert mb-2 d-none alert-danger">
+                        Email not valid *exemple@yyy.zzz
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <input type="text" class="form-control mb-2" id="userName" placeholder="enter your name">
+                    <div class="alert mb-2 d-none alert-danger">
+                        Special characters and numbers not allowed
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <input type="number" class="form-control mb-2" id="userPhone" placeholder="enter your phone number">
+                    <div class="alert mb-2 d-none alert-danger">
+                        Enter valid Phone Number
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <input type="number" class="form-control mb-2" id="userAge" placeholder="enter your age in years">
+                    <div class="alert mb-2 d-none alert-danger">
+                        Enter valid age
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <input type="password" class="form-control mb-2" id="userPassword"
+                        placeholder="enter your password">
+                    <div class="alert mb-2 d-none alert-danger">
+                        Enter valid password *Minimum eight characters, at least one letter and one number:*
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <input type="password" class="form-control mb-2" id="userRePass"
+                        placeholder="re-enter your password">
+                    <div class="alert mb-2 d-none alert-danger">
+                        Enter valid repassword
+                    </div>
+                </div>
+                <div class="col-md-12 text-center">
+                    <button disabled class="btn btn-outline-danger" id="submitBtn">submit</button>
+                </div>
+            </div>
+            <div class="row g-4 d-none" id="rowData">
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

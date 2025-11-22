@@ -1,0 +1,25 @@
+@media all and (width < 576px) {
+   
+}
+
+@media all and (576px <=width < 768px) {
+
+}
+
+@media all and (768px <=width < 992px) {
+
+}
+
+@media all and (992px <=width < 1200px) {
+
+}
+
+@media all and (1200px <=width < 1400px) {
+
+
+}
+
+@media all and (1400px <=width) {
+
+
+}
