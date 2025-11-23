@@ -137,6 +137,8 @@ for (let i = 0; i < userInputs.length; i++) {
         const finalResValues = Array.from(finalResEntries).flat().filter(x => x === true);
         if (finalResValues.length === 6) {
             submitBtn.removeAttribute('disabled');
+        }else { 
+            submitBtn.setAttribute('disabled', 'true');
         }
     })
 };
@@ -483,7 +485,7 @@ function displayAreas() {
     }
     let areaContainer = document.querySelectorAll('.area-container');
 
-        for (let i = 0; i < areaContainer.length; i++) {
+    for (let i = 0; i < areaContainer.length; i++) {
         areaContainer[i].addEventListener('click', async function (e) {
             let areaString = e.currentTarget.getAttribute('id');
             lazyLoading.classList.replace('d-none', 'd-flex');
